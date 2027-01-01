@@ -1,0 +1,13 @@
+id: unifi-network-ultimate
+name: UniFi Ultimate
+summary: Animated UniFi network dashboard
+desc: 'An animated dashboard for your UniFi network. Choose Professional, Playful or Extra styling and rotate through online clients, top clients by traffic, live download and upload gauges, a two-line chart of download and upload over the last hour, a stylized replay of the last speed test, weakest Wi-Fi clients, WAN status, network devices and topology showing each client as a dot, and pending updates. An optional UniFi Protect screen shows the latest camera detection and recognized person when that data is available. Every screen can be turned off, and long rotations are split across refreshes. Connects directly to your console with a Network API key, so the display needs a console hostname with a trusted certificate. Additional console APIs are used when available and skipped gracefully when not.'
+author: Nick Raccioppi
+fileName: unifi_network_ultimate.star
+packageName: unifinetworkultimate
+recommendedInterval: 1
+category: smart-home
+tags:
+  - tech
+  - smart-home
+  - real-time
