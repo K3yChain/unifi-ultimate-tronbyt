@@ -1,5 +1,20 @@
 # UniFi Ultimate
 
+<p align="center"><img src="images/playful_all_screens_animated.svg" alt="UniFi Ultimate, Playful theme, all screens" width="100%"></p>
+
+## Preview
+
+| Professional | Extra |
+|---|---|
+| <img src="images/professional_all_screens_animated.svg" alt="Professional theme, all screens" width="100%"> | <img src="images/extra_all_screens_animated.svg" alt="Extra theme, all screens" width="100%"> |
+
+| Live traffic gauges | Traffic history | Topology |
+|---|---|---|
+| <img src="images/live_gauge_professional_8x.svg" alt="Live download and upload gauges" width="100%"> | <img src="images/history_chart_professional_8x.svg" alt="Traffic history chart" width="100%"> | <img src="images/topology_dots_demo_8x.svg" alt="Topology with one dot per client" width="100%"> |
+
+Previews use demo data.
+
+
 An animated 64x32 dashboard for a UniFi console.
 
 ## Setup
